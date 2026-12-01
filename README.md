@@ -89,6 +89,7 @@ Source: **Official** (Anthropic), **Mine** (Ezra-Y), **Community**. Stars show t
 | [claude2figma](https://github.com/senlindesign/claude2figma) | Claude + Figma enforcement layer — component rules, preflight, style binding, reference interpreter. Keeps Figma output consistent. | Community | ⭐210 |
 | [brand](https://github.com/anthropics/skills) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Build/maintain a brand system. | Official | — |
 | [webdesign-agency-skills](https://github.com/peterhadorn/webdesign-agency-skills) | Audit any website for a client-ready sales brief, or run targeted design reviews. Agency-grade workflows. | Community | ⭐48 |
+| [kite](https://github.com/kitedotnew/kite-agent-plugins/tree/main/plugins/kite/skills/kite) | Skill + hosted MCP for Kite (kite.new), a shared design canvas: Claude draws real, editable frames, text, components and auto layout your team can edit live, then copies any frame out as HTML, React or Tailwind, or to Figma. | Community | — |
 
 ### 6. Mobile UI (iOS / SwiftUI)
 
